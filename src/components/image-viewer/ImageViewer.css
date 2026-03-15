@@ -1,0 +1,78 @@
+.image-viewer {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.image-viewer-toolbar {
+  flex-shrink: 0;
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.image-viewer-toolbar .file-label {
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.image-viewer-toolbar .file-label input {
+  position: absolute;
+  width: 0.1px;
+  height: 0.1px;
+  opacity: 0;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.image-viewer-toolbar .file-label-text {
+  display: inline-block;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--code-bg);
+}
+
+.image-viewer-toolbar .file-label-text:hover {
+  background: var(--border);
+}
+
+.close-polygon-btn {
+  padding: 0.4rem 0.75rem;
+  font-size: 0.85rem;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--accent-bg);
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.close-polygon-btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.image-viewer-placeholder {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.image-stage-wrap {
+  flex: 1;
+  min-height: 300px;
+  overflow: hidden;
+  background: var(--code-bg);
+}
+
+.image-stage-wrap canvas {
+  display: block;
+}

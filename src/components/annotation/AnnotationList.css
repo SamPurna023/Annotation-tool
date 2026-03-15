@@ -1,0 +1,89 @@
+.annotation-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.annotation-list.empty {
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+  opacity: 0.8;
+  font-size: 0.9rem;
+}
+
+.annotation-list.empty p {
+  margin: 0;
+}
+
+.annotation-list-item {
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.annotation-type {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.annotation-summary {
+  font-size: 0.85rem;
+  font-family: var(--mono);
+  color: var(--text);
+}
+
+.annotation-label {
+  font-size: 0.8rem;
+  color: var(--text-h);
+}
+
+.annotation-actions {
+  display: flex;
+  gap: 0.35rem;
+  align-items: center;
+  margin-top: 0.25rem;
+}
+
+.annotation-list-label-input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.25rem 0.4rem;
+  font-size: 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg);
+}
+
+.annotation-delete-btn {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.annotation-delete-btn:hover {
+  background: #fcc;
+  border-color: #c66;
+  color: #800;
+}
+
+@media (prefers-color-scheme: dark) {
+  .annotation-delete-btn:hover {
+    background: #522;
+    border-color: #a66;
+    color: #f88;
+  }
+}

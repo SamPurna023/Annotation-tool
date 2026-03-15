@@ -1,0 +1,9 @@
+/* App-level styles; layout is in AnnotationPage and index.css */
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  min-height: 100vh;
+  box-sizing: border-box;
+}

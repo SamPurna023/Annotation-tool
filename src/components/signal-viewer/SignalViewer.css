@@ -1,0 +1,81 @@
+.signal-viewer {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.signal-viewer-toolbar {
+  flex-shrink: 0;
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.file-label {
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.file-label input {
+  position: absolute;
+  width: 0.1px;
+  height: 0.1px;
+  opacity: 0;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.file-label-text {
+  display: inline-block;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--code-bg);
+}
+
+.file-label-text:hover {
+  background: var(--border);
+}
+
+.signal-error {
+  margin: 0;
+  color: #c00;
+  font-size: 0.85rem;
+}
+
+.signal-viewer-placeholder {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.signal-viewer-placeholder code {
+  font-size: 0.85rem;
+  padding: 0.2rem 0.4rem;
+  background: var(--code-bg);
+  border-radius: 4px;
+}
+
+.signal-chart-wrap {
+  flex: 1;
+  min-height: 300px;
+  cursor: crosshair;
+}
+
+.signal-chart-wrap .recharts-wrapper {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.signal-chart-wrap .recharts-cartesian-grid-horizontal line,
+.signal-chart-wrap .recharts-cartesian-grid-vertical line {
+  stroke: var(--border);
+}
